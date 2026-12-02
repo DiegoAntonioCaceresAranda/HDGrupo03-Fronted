@@ -12,19 +12,19 @@ const ClienteHome: React.FC = () => {
       titulo: "LA VIDA COMIENZA DESPUÉS DE UN CAFÉ",
       subtitulo: "Un café para despertar y disfrutar cada momento.",
       badge: "Café de Especialidad",
-      imagen: "https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=1920&q=80"
+      imagen: "https://res.cloudinary.com/a7viibbv/image/upload/v1796251158/7a94a3cda61660adfacdb320e28cd971.jpg"
     },
     {
       titulo: "MOMENTOS ÚNICOS EN CADA TAZA",
       subtitulo: "Repostería artesanal y aromas que abrazan tus sentidos.",
       badge: "Repostería Fresca",
-      imagen: "https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=1920&q=80"
+      imagen: "https://res.cloudinary.com/a7viibbv/image/upload/v1796251189/13d85c12aa0a7ddd3f06eae94e8ae48f.jpg"
     },
     {
       titulo: "TU REFUGIO IDEAL EN LA CIUDAD",
       subtitulo: "Un espacio cálido y diseñado para tu pausa perfecta.",
       badge: "Ambiente Acogedor",
-      imagen: "https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=1920&q=80"
+      imagen: "https://res.cloudinary.com/a7viibbv/image/upload/v1796251224/659a4b078a2b8a84fd413161a344c785.jpg"
     }
   ];
 
@@ -255,7 +255,7 @@ const ClienteHome: React.FC = () => {
           <div className="col-md-4">
             <div
               className="feature-banner-card shadow-sm text-center p-4"
-              style={{ backgroundImage: `url('https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=800&q=80')` }}
+              style={{ backgroundImage: `url('https://res.cloudinary.com/a7viibbv/image/upload/v1796251313/91ce0c32872e44c9952ecc1cfa21ecb7.jpg')` }}
             >
               <div className="feature-banner-overlay"></div>
               <div className="feature-banner-content">
@@ -270,7 +270,7 @@ const ClienteHome: React.FC = () => {
           <div className="col-md-4">
             <div
               className="feature-banner-card shadow-sm text-center p-4"
-              style={{ backgroundImage: `url('https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=800&q=80')` }}
+              style={{ backgroundImage: `url('https://res.cloudinary.com/a7viibbv/image/upload/v1796251336/ba71b79c480e202a08d637780d738707.jpg')` }}
             >
               <div className="feature-banner-overlay"></div>
               <div className="feature-banner-content">
@@ -285,7 +285,7 @@ const ClienteHome: React.FC = () => {
           <div className="col-md-4">
             <div
               className="feature-banner-card shadow-sm text-center p-4"
-              style={{ backgroundImage: `url('https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=800&q=80')` }}
+              style={{ backgroundImage: `url('https://res.cloudinary.com/a7viibbv/image/upload/v1796251356/ba62a336c687a4bf1c54fbf8c79ebcf0.jpg')` }}
             >
               <div className="feature-banner-overlay"></div>
               <div className="feature-banner-content">
@@ -492,13 +492,13 @@ const ClienteHome: React.FC = () => {
 
             <div className="col-lg-3">
               <h6 className="fw-bold mb-3 text-uppercase" style={{ color: '#d3b59d' }}>Horarios de Atención</h6>
-              <p className="text-white-50 small mb-1">Lunes a Sábado: 7:30 am – 10:00 pm</p>
-              <p className="text-white-50 small">Domingos: 8:00 am – 9:00 pm</p>
+              <p className="text-white-50 small mb-1">Lunes a Sábado: 9:00 am – 7:00 pm</p>
+              <p className="text-white-50 small">Domingos: 5:00 pm – 9:00 pm</p>
             </div>
 
             <div className="col-lg-3">
               <h6 className="fw-bold mb-3 text-uppercase" style={{ color: '#d3b59d' }}>Contacto</h6>
-              <p className="text-white-50 small mb-1"><i className="bi bi-geo-alt me-2"></i> Lima, Perú</p>
+              <p className="text-white-50 small mb-1"><i className="bi bi-geo-alt me-2"></i>  Ca. Uchura 107 - Carabayllo</p>
               <p className="text-white-50 small mb-1"><i className="bi bi-telephone me-2"></i> +51 900 000 000</p>
               <p className="text-white-50 small"><i className="bi bi-envelope me-2"></i> contacto@collinscafe.com</p>
             </div>
